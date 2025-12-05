@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* Fade animation */
+@keyframes fade {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade {
+  animation: fade .25s ease-out;
+}
+
+.shadow-airbnb {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.shadow-airbnb-lg {
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
